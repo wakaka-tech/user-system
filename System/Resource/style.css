@@ -1,0 +1,137 @@
+﻿#closeBtn {
+    image: url(':/Resource/close.png');
+    border: none;
+}
+
+#closeBtn:hover {
+    image: url(':/Resource/close-hover.png');
+}
+
+QLineEdit {
+    border: none;
+    border-bottom: 1px solid rgb(223,223,223);
+    height: 30px;
+    font: normal 12pt '微软雅黑';
+    height: 30px;
+}
+
+QLineEdit:hover {
+    border-bottom: 1px solid #1b2d43;
+}
+save
+#goRegBtn {
+    border: none;
+    color: #a6a6a6;
+}
+
+#goRegBtn:hover {
+    color: #838383;
+}
+
+QCheckBox {
+    color: #a6a6a6;
+}
+
+QCheckBox:hover {
+    color: #838383;
+}
+
+QCheckBox::indicator {
+    image: url(':/Resource/uncheck.png');
+    width: 16px;
+    height: 16px;
+}
+
+QCheckBox::indicator:checked {
+    image: url(':/Resource/check.png')
+}
+
+#loginBtn {
+    background-color: #2b3d52;
+    color: white;
+    font-size: 10pt;
+    border-radius: 5px;
+}
+
+#loginBtn:hover {
+    background-color: #6385ad;
+}
+
+#regBtn {
+    background-color: #ed474c;
+    color: white;
+    border-top-left-radius: 15px;
+    height: 35px;
+}
+
+#regBtn:hover {
+    font-size: 15pt;
+}
+
+#goLoginBtn {
+    background-color: #2b3d52;
+    color: white;
+    border-bottom-right-radius: 15px;
+    height: 35px;
+}
+
+#goLoginBtn:hover {
+    background-color: #6385ad;
+}
+/*#regW{background-color:#e6e7e8;}*/
+
+
+
+
+/*Personal-center*/
+#inforWdgt {
+    background-color: rgb(255, 255, 255)
+}
+
+#baseDataWdgt {
+    background-color: rgb(255, 255, 255)
+}
+
+#label, #label_15 {
+    background-color: rgb(240, 243, 244)
+}
+
+#widget, #widget_2 {
+    background-color: rgb(243, 243, 244)
+}
+
+
+
+#baseData, #upDataPwd {
+}
+
+#saveBtn1 {
+    background-color: #1890ff;
+    border: none;
+    border-radius: 5px;
+    width: 55px;
+    height: 28px;
+    color: white;
+}
+    #saveBtn1:hover {
+        background-color: #46a6ff;
+    }
+#closeBtn2 {
+    background-color: #ff4949;
+    border: none;
+    border-radius: 5px;
+    width: 55px;
+    height: 28px;
+    color: white;
+}
+    #closeBtn2:hover {
+        background-color: #ff6d6d;
+    }
+
+#stackedWidget {
+    color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255));
+    background-color: rgb(255, 255, 255)
+}
+
+
+
